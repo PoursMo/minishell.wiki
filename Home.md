@@ -9,7 +9,7 @@
 * add_history(char *line) : save the _line_ away in a history list of lines.
 
 ## File management and access
-* access(const char *pathname, int aMode) : Check the existence and authorization of a given file. 0 is accessed is provided with given mode.
+* access(const char *pathname, int aMode) : Check the existence and authorization of a given file. 0 is returned if access is provided with given mode.
 * open
 * read
 * close
