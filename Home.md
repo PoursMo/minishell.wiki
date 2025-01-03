@@ -14,6 +14,10 @@
 * read
 * close
 
+## Directories
+* char *getcwd(char *buff, size_t size) : returns the _buff_ argument, containing an absolute pathname of the current working directory. The size argument is the size in bytes of the character array pointed to by the _buff_ argument.
+* int chdir(const char *path) : used to change the current working directory. Sometimes 
+
 ## Processes and signals management
 * fork
 * wait : wait for any child process to finish
