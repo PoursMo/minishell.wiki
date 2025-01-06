@@ -77,6 +77,7 @@ _Apparently used to adapt to terminal types and capabilities dynamically, query 
 * free
 * write
 * exit
+* getenv
 
 
 
