@@ -67,7 +67,7 @@ _Apparently used to adapt to terminal types and capabilities dynamically, query 
 * tgoto : this routine instantiates the parameters into the given capability (??).
 * tputs : this routine applies padding information to the _str_ and outputs it. The _str_ must be a terminfo str varaible or the return value of _tgetstr_ or _tgoto_.
 
-## "I am sorry what?" 
+## Keyboard reconfiguration
 * ioctt : "input/output control", used to control hardware devices (configure settings or retrieve information from devices such as terminals, disk drives, network interfaces and more) or custom operations (execute operations that are specific to a device or a driver, which are not standard I/O operations like _read_ or _write_.
 
 ## Various
