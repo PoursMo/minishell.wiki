@@ -1,8 +1,8 @@
 ## Modules
-* [ ] Parsing (aloubry)
+* [ ] PARSING (aloubry)
+* [ ] Pipes / Exec
+* [ ] Erreurs (lbaecher)
+* [ ] Signaux (lbaecher)
 * [ ] Built-ins
-* [x] Historic (lbaecher)
-* [ ] Erreurs
-* [ ] Pipes / Exec (lbaecher)
-* [ ] Signaux (aloubry)
 * [ ] Heredoc
+* [x] Historic (lbaecher)
