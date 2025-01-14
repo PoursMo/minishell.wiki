@@ -30,7 +30,7 @@
 * char *getcwd(char *buff, size_t size) : returns the _buff_ argument, containing an absolute pathname of the current working directory. The size argument is the size in bytes of the character array pointed to by the _buff_ argument.
 * int chdir(const char *path) : used to change the current working directory. Sometimes is similar to _cd_.
 
-* DIR *oepndir(const char *dirname) : opens a directory stream corresponding to the direcrtory named by the _dirname_ argument, positionned at the first entry.
+* DIR *opendir(const char *dirname) : opens a directory stream corresponding to the direcrtory named by the _dirname_ argument, positionned at the first entry.
 * struct dirent *readdir(DIR *dirp) : returns a pointer to a structure representing the directory entry at the current position in the directory stream, which is an ordered sequence of all the directory entries in a particular directory.
 * int closedir(DIR *dirp) : closes the directorz stream refered to by _dirp_.
 
